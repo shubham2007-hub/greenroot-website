@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GreenRoot Farms — Cultivating Tomorrow</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">🌾 GreenRoot</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#weather">Weather</a></li>
+      <li><a href="#calculator">Calculator</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">&#9776;</div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <span class="close-menu" id="closeMenu">&#10005;</span>
+    <ul>
+      <li><a href="#home" onclick="closeMobile()">Home</a></li>
+      <li><a href="#services" onclick="closeMobile()">Services</a></li>
+      <li><a href="#products" onclick="closeMobile()">Products</a></li>
+      <li><a href="#weather" onclick="closeMobile()">Weather</a></li>
+      <li><a href="#calculator" onclick="closeMobile()">Calculator</a></li>
+      <li><a href="#blog" onclick="closeMobile()">Blog</a></li>
+      <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-tag">Est. 1994 · Organic · Sustainable</span>
+      <h1>From Soil<br/><em>to Soul</em></h1>
+      <p>We cultivate the finest organic produce using sustainable farming practices that respect the land, nourish communities, and secure a greener tomorrow.</p>
+      <div class="hero-btns">
+        <a href="#products" class="btn-primary">Explore Products</a>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span>2,400+</span><small>Acres Cultivated</small></div>
+      <div class="stat"><span>150+</span><small>Crop Varieties</small></div>
+      <div class="stat"><span>30 yrs</span><small>Experience</small></div>
+      <div class="stat"><span>100%</span><small>Organic</small></div>
+    </div>
+    <div class="scroll-hint">↓ Scroll</div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>🌽 Corn</span><span>🌾 Wheat</span><span>🍅 Tomatoes</span><span>🥕 Carrots</span><span>🫚 Sunflower Oil</span><span>🥬 Spinach</span><span>🌻 Sunflower</span><span>🍓 Strawberries</span><span>🫑 Peppers</span><span>🥦 Broccoli</span>
+      <span>🌽 Corn</span><span>🌾 Wheat</span><span>🍅 Tomatoes</span><span>🥕 Carrots</span><span>🫚 Sunflower Oil</span><span>🥬 Spinach</span><span>🌻 Sunflower</span><span>🍓 Strawberries</span><span>🫑 Peppers</span><span>🥦 Broccoli</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services">
+    <div class="section-header">
+      <span class="label">What We Do</span>
+      <h2>Our <em>Services</em></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🌱</div>
+        <h3>Crop Consulting</h3>
+        <p>Expert agronomists analyze your soil composition and climate to recommend optimal crop strategies for maximum yield.</p>
+        <a href="#contact" class="service-link">Learn More →</a>
+      </div>
+      <div class="service-card featured">
+        <div class="service-icon">🚜</div>
+        <h3>Farm Management</h3>
+        <p>End-to-end farm management services from planting schedules to harvest logistics, ensuring seamless operations year-round.</p>
+        <a href="#contact" class="service-link">Learn More →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💧</div>
+        <h3>Irrigation Systems</h3>
+        <p>Smart drip and sprinkler systems that reduce water consumption by up to 60% while maintaining soil moisture perfectly.</p>
+        <a href="#contact" class="service-link">Learn More →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🧪</div>
+        <h3>Soil Testing</h3>
+        <p>Comprehensive lab-grade soil analysis delivering pH, nutrient, and microbiome reports to guide fertilization plans.</p>
+        <a href="#contact" class="service-link">Learn More →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📦</div>
+        <h3>Wholesale Supply</h3>
+        <p>Direct farm-to-table wholesale supply chains for restaurants, retailers, and food processors across the region.</p>
+        <a href="#contact" class="service-link">Learn More →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🌍</div>
+        <h3>Sustainability Audit</h3>
+        <p>Certify your farm with our sustainability audit program—reduce carbon footprint and qualify for green subsidies.</p>
+        <a href="#contact" class="service-link">Learn More →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section products-section" id="products">
+    <div class="section-header">
+      <span class="label">Fresh Harvest</span>
+      <h2>Our <em>Products</em></h2>
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="vegetable">Vegetables</button>
+      <button class="filter-btn" data-filter="grain">Grains</button>
+      <button class="filter-btn" data-filter="fruit">Fruits</button>
+    </div>
+    <div class="products-grid" id="productsGrid">
+      <div class="product-card" data-cat="vegetable">
+        <div class="product-img">🥕</div>
+        <div class="product-info">
+          <span class="product-tag">Vegetable</span>
+          <h4>Organic Carrots</h4>
+          <p>Sweet, crisp carrots grown in mineral-rich soil.</p>
+          <div class="product-footer"><strong>₹45/kg</strong><button class="add-btn" onclick="addToCart('Organic Carrots', 45)">+ Add</button></div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="grain">
+        <div class="product-img">🌾</div>
+        <div class="product-info">
+          <span class="product-tag">Grain</span>
+          <h4>Heritage Wheat</h4>
+          <p>Stone-ground heritage wheat, rich in nutrients.</p>
+          <div class="product-footer"><strong>₹38/kg</strong><button class="add-btn" onclick="addToCart('Heritage Wheat', 38)">+ Add</button></div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="fruit">
+        <div class="product-img">🍓</div>
+        <div class="product-info">
+          <span class="product-tag">Fruit</span>
+          <h4>Fresh Strawberries</h4>
+          <p>Sun-ripened, hand-picked strawberries, no pesticides.</p>
+          <div class="product-footer"><strong>₹120/kg</strong><button class="add-btn" onclick="addToCart('Fresh Strawberries', 120)">+ Add</button></div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="vegetable">
+        <div class="product-img">🥦</div>
+        <div class="product-info">
+          <span class="product-tag">Vegetable</span>
+          <h4>Broccoli Crown</h4>
+          <p>Nutrient-dense broccoli harvested at peak freshness.</p>
+          <div class="product-footer"><strong>₹60/kg</strong><button class="add-btn" onclick="addToCart('Broccoli Crown', 60)">+ Add</button></div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="grain">
+        <div class="product-img">🌽</div>
+        <div class="product-info">
+          <span class="product-tag">Grain</span>
+          <h4>Sweet Corn</h4>
+          <p>Juicy, tender sweet corn — perfect for every kitchen.</p>
+          <div class="product-footer"><strong>₹30/kg</strong><button class="add-btn" onclick="addToCart('Sweet Corn', 30)">+ Add</button></div>
+        </div>
+      </div>
+      <div class="product-card" data-cat="fruit">
+        <div class="product-img">🍅</div>
+        <div class="product-info">
+          <span class="product-tag">Fruit</span>
+          <h4>Vine Tomatoes</h4>
+          <p>Heirloom vine tomatoes, vine-ripened for deep flavor.</p>
+          <div class="product-footer"><strong>₹55/kg</strong><button class="add-btn" onclick="addToCart('Vine Tomatoes', 55)">+ Add</button></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CART -->
+    <div class="cart-box" id="cartBox">
+      <h4>🛒 Cart (<span id="cartCount">0</span>)</h4>
+      <ul id="cartList"></ul>
+      <div class="cart-total">Total: ₹<span id="cartTotal">0</span></div>
+      <button class="btn-primary" onclick="clearCart()">Clear Cart</button>
+    </div>
+  </section>
+
+  <!-- WEATHER WIDGET -->
+  <section class="section weather-section" id="weather">
+    <div class="section-header">
+      <span class="label">Farm Advisory</span>
+      <h2>Weather <em>Tracker</em></h2>
+    </div>
+    <div class="weather-widget">
+      <div class="weather-top">
+        <div class="weather-main">
+          <div class="weather-icon" id="weatherIcon">⛅</div>
+          <div>
+            <h3 id="weatherCity">Your Farm</h3>
+            <p id="weatherDesc">Enter city to check weather</p>
+          </div>
+        </div>
+        <div class="weather-temp" id="weatherTemp">--°C</div>
+      </div>
+      <div class="weather-search">
+        <input type="text" id="cityInput" placeholder="Enter city name..." />
+        <button onclick="fetchWeather()">Check →</button>
+      </div>
+      <div class="weather-details" id="weatherDetails"></div>
+      <div class="farm-tip" id="farmTip"></div>
+    </div>
+  </section>
+
+  <!-- CROP YIELD CALCULATOR -->
+  <section class="section calc-section" id="calculator">
+    <div class="section-header">
+      <span class="label">Smart Tools</span>
+      <h2>Yield <em>Calculator</em></h2>
+    </div>
+    <div class="calculator-box">
+      <div class="calc-form">
+        <div class="form-group">
+          <label>Crop Type</label>
+          <select id="calcCrop">
+            <option value="wheat">Wheat</option>
+            <option value="rice">Rice</option>
+            <option value="corn">Corn</option>
+            <option value="tomato">Tomatoes</option>
+            <option value="potato">Potato</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Land Area (in acres)</label>
+          <input type="number" id="calcArea" placeholder="e.g. 5" min="0"/>
+        </div>
+        <div class="form-group">
+          <label>Soil Quality</label>
+          <select id="calcSoil">
+            <option value="1.2">Excellent</option>
+            <option value="1.0">Good</option>
+            <option value="0.8">Average</option>
+            <option value="0.6">Poor</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Irrigation</label>
+          <select id="calcIrrigation">
+            <option value="1.3">Drip Irrigation</option>
+            <option value="1.1">Sprinkler</option>
+            <option value="1.0">Flood</option>
+            <option value="0.7">Rain-fed</option>
+          </select>
+        </div>
+        <button class="btn-primary" onclick="calculateYield()">Calculate Yield</button>
+      </div>
+      <div class="calc-result" id="calcResult">
+        <div class="result-placeholder">
+          <span>🌾</span>
+          <p>Fill in the details to get your estimated yield.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEASONAL PLANTING CALENDAR -->
+  <section class="section calendar-section">
+    <div class="section-header">
+      <span class="label">Plan Ahead</span>
+      <h2>Planting <em>Calendar</em></h2>
+    </div>
+    <div class="calendar-grid">
+      <div class="month-card"><h4>Jan – Feb</h4><ul><li>🥕 Carrots</li><li>🥬 Spinach</li><li>🧅 Onions</li></ul></div>
+      <div class="month-card"><h4>Mar – Apr</h4><ul><li>🍅 Tomatoes</li><li>🫑 Peppers</li><li>🥒 Cucumbers</li></ul></div>
+      <div class="month-card"><h4>May – Jun</h4><ul><li>🌽 Corn</li><li>🥜 Peanuts</li><li>🌻 Sunflower</li></ul></div>
+      <div class="month-card"><h4>Jul – Aug</h4><ul><li>🌾 Wheat</li><li>🫘 Soybeans</li><li>🥦 Broccoli</li></ul></div>
+      <div class="month-card"><h4>Sep – Oct</h4><ul><li>🥔 Potatoes</li><li>🧄 Garlic</li><li>🌿 Herbs</li></ul></div>
+      <div class="month-card"><h4>Nov – Dec</h4><ul><li>🫛 Peas</li><li>🥬 Lettuce</li><li>🌱 Mustard</li></ul></div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="section blog-section" id="blog">
+    <div class="section-header">
+      <span class="label">Knowledge Hub</span>
+      <h2>Farm <em>Insights</em></h2>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card large">
+        <div class="blog-thumb">🌿</div>
+        <div class="blog-body">
+          <span class="blog-tag">Soil Health</span>
+          <h3>Why Microbiome-Rich Soil Triples Your Yield</h3>
+          <p>Modern research confirms that a thriving underground ecosystem is the single biggest predictor of long-term farm productivity...</p>
+          <a href="#" class="blog-read">Read Article →</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb small">💧</div>
+        <div class="blog-body">
+          <span class="blog-tag">Water Management</span>
+          <h3>Drip Irrigation: A Complete Guide</h3>
+          <p>Save up to 60% water and improve crop health simultaneously.</p>
+          <a href="#" class="blog-read">Read →</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb small">🌦️</div>
+        <div class="blog-body">
+          <span class="blog-tag">Climate</span>
+          <h3>Adapting Crops to Changing Monsoons</h3>
+          <p>How Indian farmers are adjusting sowing windows in response to irregular rainfall.</p>
+          <a href="#" class="blog-read">Read →</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb small">🐛</div>
+        <div class="blog-body">
+          <span class="blog-tag">Pest Control</span>
+          <h3>Natural Pest Management Without Chemicals</h3>
+          <p>Companion planting, neem oil, and beneficial insects as sustainable alternatives.</p>
+          <a href="#" class="blog-read">Read →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="newsletter-content">
+      <span>📬</span>
+      <h2>Get Weekly Farm Tips</h2>
+      <p>Join 12,000+ farmers receiving our actionable agri-advisory newsletter every Monday morning.</p>
+      <div class="newsletter-form">
+        <input type="email" id="emailInput" placeholder="your@email.com" />
+        <button onclick="subscribeNewsletter()">Subscribe Free</button>
+      </div>
+      <p class="newsletter-note" id="newsletterMsg"></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="section-header">
+      <span class="label">Get In Touch</span>
+      <h2>Contact <em>Us</em></h2>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="info-item"><span>📍</span><div><strong>Address</strong><p>GreenRoot Farm, NH-44, Sambhajinagar, Maharashtra 431001</p></div></div>
+        <div class="info-item"><span>📞</span><div><strong>Phone</strong><p>+91 98765 43210</p></div></div>
+        <div class="info-item"><span>✉️</span><div><strong>Email</strong><p>hello@greenrootfarms.in</p></div></div>
+        <div class="info-item"><span>🕐</span><div><strong>Hours</strong><p>Mon–Sat: 7am – 6pm</p></div></div>
+      </div>
+      <form class="contact-form" onsubmit="submitForm(event)">
+        <div class="form-row">
+          <input type="text" id="fname" placeholder="Your Name" required />
+          <input type="email" id="femail" placeholder="Email Address" required />
+        </div>
+        <input type="text" id="fsubject" placeholder="Subject" required />
+        <textarea id="fmessage" placeholder="Your message..." rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+        <p id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h3>🌾 GreenRoot</h3>
+        <p>Cultivating tomorrow's food security through sustainable, organic farming practices rooted in tradition and driven by innovation.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul><li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#products">Products</a></li><li><a href="#blog">Blog</a></li></ul>
+      </div>
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <ul><li><a href="#">Crop Guide</a></li><li><a href="#">Soil Manual</a></li><li><a href="#">Govt. Schemes</a></li><li><a href="#">Market Prices</a></li></ul>
+      </div>
+      <div class="footer-links">
+        <h4>Follow Us</h4>
+        <ul><li><a href="#">🐦 Twitter</a></li><li><a href="#">📘 Facebook</a></li><li><a href="#">📸 Instagram</a></li><li><a href="#">▶️ YouTube</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 GreenRoot Farms. All rights reserved. Made with ❤️ for farmers.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
